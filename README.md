@@ -11,18 +11,6 @@ Right now I'm working on **[BiteCheck-App](https://github.com/lavinis9/BiteCheck
 
 <a href="https://github.com/lavinis9?tab=achievements"><img src="https://www.gitskins.com/api/section/achievement-shelf?username=lavinis9" width="100%" alt="GitHub achievements for lavinis9" /></a>
 
-## Projects
-
-<table>
-<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th align="right">Stars</th></tr></thead>
-<tbody>
-<tr><td align="left"><a href="https://github.com/lavinis9/SmarCalc">SmarCalc</a></td><td align="left">A Scientific Calculator built with C++</td><td align="left">C++</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/lavinis9/Superleague-DB">Superleague-DB</a></td><td align="left">MySQL database side project — Top 4 teams of Superleague Greece at season 2024/25</td><td align="left">SQL</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/lavinis9/GLD">GLD</a></td><td align="left">A nice website is loading</td><td align="left">JavaScript</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/lavinis9/BiteCheck-App">BiteCheck-App</a></td><td align="left">A Backend App That Adheres To Software Principles</td><td align="left">C++</td><td align="right">0</td></tr>
-</tbody>
-</table>
-
 ## Tools
 
 <p><img src="https://skillicons.dev/icons?i=javascript,cpp,css,html&theme=dark" alt="JavaScript, C++, CSS, HTML" /></p>
@@ -35,13 +23,6 @@ Right now I'm working on **[BiteCheck-App](https://github.com/lavinis9/BiteCheck
 <tr><td align="right">322</td><td align="right">10 days</td><td align="right">11 days</td><td align="right">0</td><td align="right">5</td></tr>
 </tbody>
 </table>
-
-<sub>Top languages</sub><br />
-<b>JavaScript</b> 95% &nbsp;·&nbsp; <b>C++</b> 1% &nbsp;·&nbsp; <b>SQL</b> 1% &nbsp;·&nbsp; <b>CSS</b> 1% &nbsp;·&nbsp; <b>HTML</b> 1%
-
-## Contact
-
-<a href="https://github.com/lavinis9">GitHub</a>
 
 ---
 

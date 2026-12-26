@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Lampros Vinis</h1>
 <p><b>Frontend or full-stack engineer</b></p>
-<p><a href="https://github.com/lavinis9?tab=followers"><img src="https://img.shields.io/badge/Followers-5-24292f?style=flat&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="Followers: 5" /></a>
+<p><a href="https://github.com/lavinis9?tab=followers"><img src="https://img.shields.io/badge/Followers-5-24292f?style=flat&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="Followers: 6" /></a>
 <a href="https://github.com/lavinis9?tab=repositories"><img src="https://img.shields.io/badge/Repositories-5-1f6feb?style=flat&amp;labelColor=1e1b4b" alt="Repositories: 5" /></a></p>
 </div>
 
